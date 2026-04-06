@@ -1,0 +1,52 @@
+.recipe
+{
+    display: flex;
+    flex-direction: column;
+    width: 600px;
+    height: auto;
+    overflow: visible;
+    margin: 20px;
+    padding: 20px;
+    margin-left:500px;
+    margin-top: 50px;
+    border-radius: 10px;
+    background-color: white;
+    line-height: 25px;
+    font-family: Georgia;
+}
+.preptime
+{
+    background-color: rgba(212, 187, 235, 0.323);
+    border-radius: 10px;
+    padding: 10px;
+    font-family: Georgia;
+}
+
+.recipe img
+{
+    align-items: center;
+    justify-content: center;
+    width: 600px;
+    height: 300px;
+    border-radius: 10px;
+}
+.recipe h2
+{
+    font-size: 16px;
+    color: rgb(144, 104, 5);
+    font-family: Georgia;
+}
+.recipe p,li
+{
+    font-size: 11px;
+    font-family: Georgia;
+}
+body
+{
+    background-color: rgba(255, 235, 205, 0.679);
+}
+span
+{
+    color: rgb(144, 104, 5);
+   
+}
